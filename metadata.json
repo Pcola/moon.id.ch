@@ -1,0 +1,7 @@
+{
+  "name": "moon.id.ch - Lucia Kajan Konditorei",
+  "description": "Elegante und moderne Website für die Konditorin Lucia Kajan (moon.id.ch), die handgefertigte Torten, Macarons und andere süße Köstlichkeiten in Basel, Schweiz, anbietet.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
